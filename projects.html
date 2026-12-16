@@ -10,10 +10,7 @@
   <meta name="keywords" content="مشاريع كاميرات مراقبة, مشاريع تحكم في الدخول, security projects Egypt, hotel access control" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://arkumtech.com/projects.html" />
-  <link rel="alternate" hreflang="ar" href="https://arkumtech.com/projects.html" />
-  <link rel="alternate" hreflang="en" href="https://arkumtech.com/projects.html" />
-  <link rel="alternate" hreflang="x-default" href="https://arkumtech.com/projects.html" />
-  <meta property="og:type" content="website" />
+<meta property="og:type" content="website" />
   <meta property="og:site_name" content="Arkum Tech" />
   <meta property="og:title" content="مشاريع أنظمة المراقبة والتحكم في الدخول | Projects — Arkum Tech" />
   <meta property="og:description" content="نماذج مشروعات تنفيذ كاميرات مراقبة وتحكم في الدخول وحضور وانصراف في المكاتب والفنادق والمصانع والمستشفيات. Security projects by Arkum Tech." />
@@ -31,11 +28,73 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/custom.css?v=20261125" />
+  <link rel="stylesheet" href="css/custom.css?v=20261216" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "مشاريع | Projects", "url": "https://arkumtech.com/projects.html", "description": "Security and low-current deployments across offices, hotels, hospitals, factories and campuses.", "inLanguage": ["ar", "en"], "isPartOf": {"@id": "https://arkumtech.com/#website"}, "about": {"@id": "https://arkumtech.com/#business"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Integrated Security for Corporate Headquarters"}, {"@type": "ListItem", "position": 2, "name": "Hotel Access Control & Guest Experience"}, {"@type": "ListItem", "position": 3, "name": "Hospital-Wide Surveillance & Restricted Access"}, {"@type": "ListItem", "position": 4, "name": "Manufacturing Plant Time & Attendance"}, {"@type": "ListItem", "position": 5, "name": "Office Build-Out: Network & Low-Current"}, {"@type": "ListItem", "position": 6, "name": "Campus Entrance Control Deployment"}]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://arkumtech.com/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://arkumtech.com/projects.html"}]}</script>
 </head>
 <body>
 
-  <div data-component="navbar"></div>
+  <!--component:navbar-->
+<!-- ============================================================
+     ARKUM TECH — NAVBAR COMPONENT
+     ------------------------------------------------------------
+     Loaded by /js/main.js into <div id="component-navbar"></div>
+     Active page detection runs after injection.
+     ------------------------------------------------------------
+     TO EDIT NAV LINKS:
+     1. Update the <a> tags below
+     2. Update the same links in /components/footer.html
+     3. The data-page attribute matches filename without .html
+     ============================================================ -->
+
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+
+    <!-- Logo -->
+    <a href="index.html" class="navbar-logo" aria-label="Arkum Tech home">
+      <img src="assets/images/logo-mark.png" class="logo-mark" alt="Arkum Tech" />
+      <span>ARKUM<span class="logo-accent">TECH</span></span>
+    </a>
+
+    <!-- Desktop Links -->
+    <div class="navbar-links">
+      <a href="index.html"          class="navbar-link" data-page="index">Home</a>
+      <a href="about.html"          class="navbar-link" data-page="about">About</a>
+      <a href="services.html"       class="navbar-link" data-page="services">Services</a>
+      <a href="projects.html"       class="navbar-link active" data-page="projects">Projects</a>
+      <a href="articles.html"       class="navbar-link" data-page="articles">Articles</a>
+      <a href="contact.html"        class="navbar-link" data-page="contact">Contact</a>
+    </div>
+
+    <!-- Desktop CTA -->
+    <a href="contact.html" class="btn btn-primary btn-sm navbar-cta">
+      Request a Quote
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+
+  <!-- Mobile Panel -->
+  <div class="navbar-mobile" id="navbarMobile">
+    <a href="index.html"    data-page="index">Home</a>
+    <a href="about.html"    data-page="about">About</a>
+    <a href="services.html" data-page="services">Services</a>
+    <a href="projects.html" data-page="projects">Projects</a>
+    <a href="articles.html" data-page="articles">Articles</a>
+    <a href="contact.html"  data-page="contact">Contact</a>
+    <a href="contact.html" class="btn btn-primary">
+      Request a Quote
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+
+</nav>
+<!--/component:navbar-->
 
   <!-- ========== PAGE HERO ========== -->
   <section class="page-hero">
@@ -58,6 +117,7 @@
         A representative cross-section of integrated security and infrastructure deployments —
         from corporate towers to industrial facilities, hospitality to healthcare.
       </p>
+      <p class="text-lead ar-lead" lang="ar" dir="rtl" style="max-width:720px;margin:14px auto 0;font-size:1rem;">نماذج لمشروعات تنفيذ أنظمة كاميرات المراقبة والتحكم في الدخول والحضور والانصراف في المكاتب والفنادق والمستشفيات والمصانع والمنشآت التعليمية.</p>
     </div>
   </section>
 
@@ -76,12 +136,217 @@
       </div>
 
       <!-- Projects grid (rendered from /data/projects.json) -->
-      <div class="projects-grid reveal-stagger" data-render="projects" id="projectsGrid">
-        <div class="card" style="opacity:0.4;">
-          <div class="hex-icon"></div>
-          <h3 class="text-h4">Loading projects...</h3>
+      <div class="projects-grid reveal-stagger" data-render="projects" id="projectsGrid"><!--render:projects-->
+<article class="card project-card" data-project-id="corporate-tower-security">
+        <div class="project-image" style="background: linear-gradient(135deg, #1B3A6B, #0F1E36); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
+          <div class="project-art"><svg viewBox="0 0 400 225" stroke="#2DD4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="20" y="120" width="50" height="85" fill="rgba(45,212,240,.05)" opacity=".5"></rect><rect x="330" y="105" width="52" height="100" fill="rgba(45,212,240,.05)" opacity=".5"></rect>
+      <rect x="140" y="30" width="120" height="175" fill="rgba(30,91,168,.25)"></rect>
+      <path d="M140 52h120M140 74h120M140 96h120M140 118h120M140 140h120M140 162h120M140 184h120" opacity=".25"></path>
+      <path d="M170 30v175M200 30v175M230 30v175" opacity=".18"></path>
+      <g fill="#2DD4F0" stroke="none"><rect x="148" y="58" width="14" height="10" opacity=".6"></rect><rect x="178" y="102" width="14" height="10" opacity=".8"></rect><rect x="208" y="146" width="14" height="10" opacity=".6"></rect><rect x="238" y="80" width="14" height="10" opacity=".8"></rect><rect x="178" y="168" width="14" height="10" opacity=".5"></rect></g>
+      <path d="M200 6l16 7v12c0 10-7 17-16 20-9-3-16-10-16-20V13z" fill="rgba(10,22,40,.9)"></path><path d="m193 24 5 5 9-10"></path>
+      <g class="pa-pulse"><circle cx="140" cy="60" r="4" fill="#2DD4F0"></circle><circle cx="260" cy="122" r="4" fill="#2DD4F0"></circle><circle cx="140" cy="164" r="4" fill="#2DD4F0"></circle></g>
+      <path d="M10 205h380" opacity=".5"></path><rect x="190" y="185" width="20" height="20" fill="rgba(10,22,40,.9)"></rect></svg></div>
+          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">Commercial</div>
+          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+    <path d="M9 12l2 2 4-4"></path>
+  </svg>
+          </div>
         </div>
-      </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"><span class="tag tag-dot">CCTV</span><span class="tag tag-dot">Access Control</span><span class="tag tag-dot">VMS</span></div>
+        <h3 class="text-h4" style="margin-bottom: 8px;">Integrated Security for Corporate Headquarters</h3>
+        <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">End-to-end security platform unifying CCTV, access control, and visitor management across a 14-floor corporate tower with executive-floor restrictions.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">14 floors · 120+ cameras</div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">Multi-floor tower</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="card project-card" data-project-id="hotel-access-control">
+        <div class="project-image" style="background: linear-gradient(135deg, #0F1E36, #1B3A6B); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
+          <div class="project-art"><svg viewBox="0 0 400 225" stroke="#2DD4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M0 175h400M60 175L150 70h100l90 105" opacity=".35"></path><path d="M150 70v105M250 70v105" opacity=".35"></path>
+      <rect x="30" y="60" width="80" height="115" fill="rgba(30,91,168,.25)"></rect><rect x="145" y="82" width="110" height="93" fill="rgba(30,91,168,.18)"></rect><rect x="290" y="60" width="80" height="115" fill="rgba(30,91,168,.25)"></rect>
+      <circle cx="98" cy="120" r="3" fill="#2DD4F0"></circle><circle cx="358" cy="120" r="3" fill="#2DD4F0"></circle>
+      <rect x="116" y="100" width="18" height="30" rx="3" fill="rgba(10,22,40,.9)"></rect><g class="pa-blink"><circle cx="125" cy="108" r="3" fill="#34D399" stroke="none"></circle></g><path d="M121 118h8M121 123h8" opacity=".7"></path>
+      <rect x="266" y="100" width="18" height="30" rx="3" fill="rgba(10,22,40,.9)"></rect><g class="pa-blink pa-d2"><circle cx="275" cy="108" r="3" fill="#2DD4F0" stroke="none"></circle></g><path d="M271 118h8M271 123h8" opacity=".7"></path>
+      <g transform="translate(168 105)"><circle cx="14" cy="14" r="9"></circle><path d="M21 21l24 24M36 36l6-6M30 42l6-6"></path></g>
+      <path d="M185 40a22 22 0 0 1 30 0M175 30a38 38 0 0 1 50 0" class="pa-blink pa-d3" opacity=".8"></path><circle cx="200" cy="50" r="3" fill="#2DD4F0" stroke="none"></circle></svg></div>
+          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">Hospitality</div>
+          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+    <circle cx="12" cy="16" r="1.2" fill="currentColor"></circle>
+  </svg>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"><span class="tag tag-dot">Access Control</span><span class="tag tag-dot">Mobile Credentials</span><span class="tag tag-dot">Integration</span></div>
+        <h3 class="text-h4" style="margin-bottom: 8px;">Hotel Access Control &amp; Guest Experience</h3>
+        <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">Mobile-credential access control system across guest rooms, staff areas, and back-of-house, integrated with the property management system.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">220 rooms · 320 doors</div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">Resort property</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="card project-card" data-project-id="hospital-surveillance">
+        <div class="project-image" style="background: linear-gradient(135deg, #1B3A6B, #1E5BA8); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
+          <div class="project-art"><svg viewBox="0 0 400 225" stroke="#2DD4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="110" y="70" width="180" height="135" fill="rgba(30,91,168,.22)"></rect><rect x="50" y="120" width="60" height="85" fill="rgba(45,212,240,.05)" opacity=".5"></rect><rect x="290" y="120" width="60" height="85" fill="rgba(45,212,240,.05)" opacity=".5"></rect>
+      <path d="M110 108h180M110 150h180M170 70v135M230 70v135" opacity=".2"></path>
+      <rect x="180" y="20" width="40" height="40" rx="6" fill="rgba(10,22,40,.9)"></rect><path d="M200 28v24M188 40h24" stroke-width="3"></path>
+      <g transform="translate(70 32)"><rect x="0" y="6" width="30" height="16" rx="3" fill="rgba(10,22,40,.9)"></rect><circle cx="26" cy="14" r="4"></circle><path d="M30 14l60 38M30 14l60 6" opacity=".4" class="pa-blink"></path></g>
+      <g transform="translate(300 32) scale(-1 1) translate(-30 0)"><rect x="0" y="6" width="30" height="16" rx="3" fill="rgba(10,22,40,.9)"></rect><circle cx="26" cy="14" r="4"></circle><path d="M30 14l60 38M30 14l60 6" opacity=".4" class="pa-blink pa-d2"></path></g>
+      <g fill="#2DD4F0" stroke="none"><circle cx="140" cy="128" r="3.5" class="pa-pulse"></circle><circle cx="200" cy="170" r="3.5" class="pa-pulse"></circle><circle cx="260" cy="128" r="3.5" class="pa-pulse"></circle></g>
+      <rect x="185" y="175" width="30" height="30" fill="rgba(10,22,40,.9)"></rect></svg></div>
+          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">Healthcare</div>
+          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+    <circle cx="12" cy="12" r="3"></circle>
+  </svg>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"><span class="tag tag-dot">CCTV</span><span class="tag tag-dot">Biometric</span><span class="tag tag-dot">Compliance</span></div>
+        <h3 class="text-h4" style="margin-bottom: 8px;">Hospital-Wide Surveillance &amp; Restricted Access</h3>
+        <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">Multi-zone surveillance with restricted-area access control covering pharmacy, server room, neonatal unit, and patient records archives.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">180 cameras · 45 controlled doors</div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">General hospital</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="card project-card" data-project-id="factory-time-attendance">
+        <div class="project-image" style="background: linear-gradient(135deg, #0F1E36, #1B3A6B); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
+          <div class="project-art"><svg viewBox="0 0 400 225" stroke="#2DD4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M20 205V120l40 22v-22l40 22v-22l40 22v-22l40 22V70h30v135z" fill="rgba(30,91,168,.25)"></path>
+      <path d="M210 70V40M226 70V30" stroke-width="5" opacity=".6"></path><g class="pa-rise" opacity=".5"><circle cx="212" cy="28" r="6"></circle><circle cx="230" cy="16" r="5"></circle></g>
+      <path d="M20 205h360" opacity=".5"></path><g fill="#2DD4F0" stroke="none" opacity=".7"><rect x="40" y="160" width="12" height="10"></rect><rect x="76" y="160" width="12" height="10"></rect><rect x="112" y="160" width="12" height="10"></rect></g>
+      <rect x="262" y="60" width="110" height="130" rx="8" fill="rgba(10,22,40,.92)"></rect>
+      <circle cx="317" cy="105" r="30"></circle><g class="pa-spin"><path d="M317 105V82" stroke-width="2.4"></path></g><path d="M317 105l16 8" stroke-width="2.4"></path><circle cx="317" cy="105" r="2.5" fill="#2DD4F0"></circle>
+      <path d="M296 153a21 21 0 0 1 42 0M301 158a16 16 0 0 1 32 0M306 163a11 11 0 0 1 22 0M312 168a5 5 0 0 1 10 0" opacity=".8" class="pa-blink"></path></svg></div>
+          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">Industrial</div>
+          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"></circle>
+    <path d="M12 7v5l3 2"></path>
+  </svg>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"><span class="tag tag-dot">Time &amp; Attendance</span><span class="tag tag-dot">Biometric</span><span class="tag tag-dot">ERP Integration</span></div>
+        <h3 class="text-h4" style="margin-bottom: 8px;">Manufacturing Plant Time &amp; Attendance</h3>
+        <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">Multi-shift biometric attendance system with payroll integration for a 600-person manufacturing facility operating three shifts.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">600 employees · 3 shifts</div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">Industrial facility</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="card project-card" data-project-id="office-network-fitout">
+        <div class="project-image" style="background: linear-gradient(135deg, #1B3A6B, #0F1E36); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
+          <div class="project-art"><svg viewBox="0 0 400 225" stroke="#2DD4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="165" y="92" width="70" height="40" rx="6" fill="rgba(30,91,168,.35)"></rect><g fill="#2DD4F0" stroke="none"><circle cx="180" cy="112" r="3" class="pa-blink"></circle><circle cx="195" cy="112" r="3" class="pa-blink pa-d2"></circle><circle cx="210" cy="112" r="3" class="pa-blink pa-d3"></circle><circle cx="225" cy="112" r="3" class="pa-blink"></circle></g>
+      <path d="M200 92V50M165 112H90M235 112h75M185 132l-60 52M215 132l60 52" class="pa-flow" stroke-dasharray="5 6"></path>
+      <g fill="rgba(10,22,40,.92)"><rect x="176" y="22" width="48" height="30" rx="4"></rect><rect x="42" y="94" width="48" height="30" rx="4"></rect><rect x="310" y="94" width="48" height="30" rx="4"></rect><rect x="92" y="176" width="48" height="30" rx="4"></rect><rect x="260" y="176" width="48" height="30" rx="4"></rect></g>
+      <path d="M188 14a18 18 0 0 1 24 0M193 8a10 10 0 0 1 14 0M184 52h32M54 124h24M322 124h24M104 206h24M272 206h24" opacity=".7"></path>
+      <circle cx="200" cy="37" r="5"></circle><path d="M52 109h30M320 109h30M102 191h30M270 191h30" opacity=".5"></path></svg></div>
+          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">Commercial</div>
+          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="5" r="2"></circle>
+    <circle cx="5" cy="19" r="2"></circle>
+    <circle cx="19" cy="19" r="2"></circle>
+    <path d="M12 7v3"></path>
+    <path d="M12 10l-5 7"></path>
+    <path d="M12 10l5 7"></path>
+    <path d="M5 19h14"></path>
+  </svg>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"><span class="tag tag-dot">Networking</span><span class="tag tag-dot">Cabling</span><span class="tag tag-dot">Wi-Fi 6</span></div>
+        <h3 class="text-h4" style="margin-bottom: 8px;">Office Build-Out: Network &amp; Low-Current</h3>
+        <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">Full structured cabling, fiber backbone, switching, and Wi-Fi for a 4,500 m² office fit-out — engineered for 350 workstations and AV-heavy meeting rooms.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">4,500 m² · 350 workstations</div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">Commercial office</div>
+          </div>
+        </div>
+      </article>
+    
+      <article class="card project-card" data-project-id="campus-turnstile-deployment">
+        <div class="project-image" style="background: linear-gradient(135deg, #0F1E36, #1E5BA8); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
+          <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
+          <div class="project-art"><svg viewBox="0 0 400 225" stroke="#2DD4F0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M40 90l160-52 160 52" fill="rgba(30,91,168,.2)"></path><path d="M60 90v40M340 90v40M100 80v50M300 80v50" opacity=".4"></path><path d="M0 205h400" opacity=".5"></path>
+      <g stroke-width="2.2"><path d="M90 205v-72M160 205v-72M240 205v-72M310 205v-72"></path></g>
+      <g fill="rgba(10,22,40,.95)"><rect x="82" y="123" width="16" height="14" rx="3"></rect><rect x="152" y="123" width="16" height="14" rx="3"></rect><rect x="232" y="123" width="16" height="14" rx="3"></rect><rect x="302" y="123" width="16" height="14" rx="3"></rect></g>
+      <g class="pa-blink"><circle cx="90" cy="130" r="2.5" fill="#34D399" stroke="none"></circle><circle cx="310" cy="130" r="2.5" fill="#34D399" stroke="none"></circle></g>
+      <g opacity=".9"><path d="M98 165h54M248 165h54"></path><path d="M98 178h54M248 178h54" opacity=".5"></path></g>
+      <g fill="#2DD4F0" stroke="none" class="pa-walk"><circle cx="125" cy="150" r="5"></circle><path d="M118 190q7-26 14 0z"></path><circle cx="275" cy="150" r="5" opacity=".8"></circle><path d="M268 190q7-26 14 0z" opacity=".8"></path></g>
+      <rect x="180" y="70" width="40" height="22" rx="4" fill="rgba(10,22,40,.92)"></rect><path d="M188 81h24M194 77h12" opacity=".8"></path></svg></div>
+          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">Education</div>
+          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 21V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14"></path>
+    <path d="M21 21V7a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v14"></path>
+    <path d="M9 12h6"></path>
+    <path d="M2 21h20"></path>
+  </svg>
+          </div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;"><span class="tag tag-dot">Turnstiles</span><span class="tag tag-dot">RFID</span><span class="tag tag-dot">Visitor Management</span></div>
+        <h3 class="text-h4" style="margin-bottom: 8px;">Campus Entrance Control Deployment</h3>
+        <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">Speed-gate turnstile deployment at campus main entrances with student / staff credential integration and visitor QR-pass workflow.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">4 entrances · 12 lanes</div>
+          </div>
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">University campus</div>
+          </div>
+        </div>
+      </article>
+<!--/render:projects--></div>
 
       <!-- Empty state -->
       <div id="projectsEmpty" style="display:none;text-align:center;padding:64px 24px;">
@@ -155,19 +420,143 @@
   </section>
 
   <!-- CTA -->
-  <div data-component="cta-band"></div>
+  <!--component:cta-band-->
+<!-- ============================================================
+     ARKUM TECH — CTA BAND COMPONENT
+     ------------------------------------------------------------
+     Drop into any page with: <div data-component="cta-band"></div>
+     Edit headline/subhead/buttons here once — reflects everywhere.
+     ============================================================ -->
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="text-label accent-line">// GET STARTED</span>
+      <h2 class="text-h2" style="margin-bottom: 16px;">
+        Ready to <span class="text-gradient">secure your infrastructure</span>?
+      </h2>
+      <p class="text-lead" style="max-width: 580px; margin: 0 auto 32px;">
+        Talk to our team about your security requirements. We deliver scoped, scaled,
+        and supported systems — from initial site survey to long-term maintenance.
+      </p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary btn-lg">
+          Request a Quote
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="services.html" class="btn btn-secondary btn-lg">
+          Explore Services
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<!--/component:cta-band-->
 
   <!-- Footer -->
-  <div data-component="footer"></div>
+  <!--component:footer-->
+<!-- ============================================================
+     ARKUM TECH — FOOTER COMPONENT
+     ------------------------------------------------------------
+     TO EDIT FOOTER:
+     - Update contact info in column 1
+     - Service links auto-match the navbar
+     - Update social links at the bottom
+     ============================================================ -->
+
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <!-- Column 1: Brand + Address -->
+      <div class="footer-col">
+        <a href="index.html" class="navbar-logo" style="margin-bottom: 16px;">
+          <img src="assets/images/logo-mark.png" alt="Arkum Tech logo" width="40" height="40" class="logo-mark" />
+          <span>ARKUM<span class="logo-accent">TECH</span></span>
+        </a>
+        <p class="text-caption" style="max-width: 320px; margin-bottom: 16px; line-height: 1.6;">
+          Security solutions provider and system integrator. Engineered for reliability,
+          designed for scalable infrastructure.
+        </p>
+        <div style="display: flex; gap: 12px;">
+          <a href="https://wa.me/201111016335" target="_blank" rel="noopener" aria-label="WhatsApp" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid var(--border-default);border-radius:6px;color:var(--color-slate-400);transition:all 200ms;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          </a>
+          <a href="mailto:info@arkumtech.com" aria-label="Email" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid var(--border-default);border-radius:6px;color:var(--color-slate-400);transition:all 200ms;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Services -->
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="cctv-systems.html">CCTV Systems</a></li>
+          <li><a href="access-control-systems.html">Access Control</a></li>
+          <li><a href="time-attendance-systems.html">Time Attendance</a></li>
+          <li><a href="turnstiles-entrance-control.html">Turnstiles</a></li>
+          <li><a href="networking-low-current.html">Networking</a></li>
+          <li><a href="general-supplies.html">General Supplies</a></li>
+          <li><a href="technical-consulting-installation.html">Installation &amp; Consulting</a></li>
+          <li><a href="software-app-development.html">App Development</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="articles.html">Articles</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html">Request a Quote</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li style="display:flex;align-items:flex-start;gap:8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:4px;color:var(--color-electric-cyan);flex-shrink:0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+201111016335">+20 111 101 6335</a>
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:4px;color:var(--color-electric-cyan);flex-shrink:0;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@arkumtech.com">info@arkumtech.com</a>
+          </li>
+          <li style="display:flex;align-items:flex-start;gap:8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:4px;color:var(--color-electric-cyan);flex-shrink:0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span style="color:var(--color-slate-400);font-size:0.9375rem;">Street 9, Mokattam, Cairo, Egypt</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p>© <span id="footerYear">2026</span> Arkum Tech. All rights reserved.</p>
+      <p class="footer-ar" dir="rtl" lang="ar" style="font-size:.8125rem;color:var(--color-slate-400)">أركوم تك — كاميرات مراقبة · تحكم في الدخول · حضور وانصراف · بوابات · شبكات وتيار خفيف — القاهرة، مصر</p>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--color-slate-600);letter-spacing:0.1em;">// SECURITY · INFRASTRUCTURE · INTEGRATION</p>
+    </div>
+
+  </div>
+</footer>
+<!--/component:footer-->
 
   <!-- WhatsApp -->
   <a href="https://wa.me/201111016335" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
   </a>
 
-  <script src="js/icons.js?v=20261125"></script>
-  <script src="js/main.js?v=20261125"></script>
-  <script src="js/data-loader.js?v=20261125"></script>
+  <script src="js/icons.js?v=20261216"></script>
+  <script src="js/main.js?v=20261216"></script>
+  <script src="js/data-loader.js?v=20261216"></script>
 
   <!-- Filter logic for this page only -->
   <script>
