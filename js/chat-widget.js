@@ -42,11 +42,17 @@
       err = panel.querySelector('.chat-err'), sendBtn = panel.querySelector('.chat-send'),
       fName = form.elements.name, fPhone = form.elements.phone, fMsg = form.elements.message;
 
-  function bubble(text, who) {
+  /* conversation is kept in this browser (localStorage) so it survives page changes */
+  var hist = [];
+  function saveHist() { try { localStorage.setItem('ak_log', JSON.stringify(hist.slice(-60))); } catch (e) {} }
+  function bubble(text, who, noSave) {
     var d = document.createElement('div'); d.className = 'chat-b ' + who; d.textContent = text;
     log.appendChild(d); log.scrollTop = log.scrollHeight;
+    if (!noSave) { hist.push([who, text]); saveHist(); }
   }
-  bubble(T.hello, 'bot');
+  try { hist = JSON.parse(localStorage.getItem('ak_log') || '[]') || []; } catch (e) { hist = []; }
+  bubble(T.hello, 'bot', true);
+  hist.forEach(function (h) { bubble(h[1], h[0], true); });
   try { fName.value = sessionStorage.getItem('ak_n') || ''; fPhone.value = sessionStorage.getItem('ak_p') || ''; } catch (e) {}
 
   /* ---- two-way: owner replies (sent from Telegram) appear here ---- */
