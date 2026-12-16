@@ -37,6 +37,21 @@ def set_active(html, page):
         return tag
     return re.sub(r'<a [^>]*data-page="[^"]+"[^>]*>', f, html)
 
+def ensure_main(h):
+    """one <main> landmark per page (accessibility + page structure)"""
+    if '<main' not in h:
+        h = h.replace('<!--/component:navbar-->', '<!--/component:navbar-->\n<main id="main">', 1)
+        h = h.replace('<!--component:footer-->', '</main>\n<!--component:footer-->', 1)
+    else:
+        h = h.replace('<main>', '<main id="main">', 1)
+        # keep the CTA band inside <main> (not for service pages: JS owns their <main>)
+        if 'id="svcMain"' not in h:
+            i, j = h.find('</main>'), h.find('<!--component:cta-band-->')
+            if i != -1 and j != -1 and i < j:
+                h = h[:i] + h[i+len('</main>'):]
+                h = h.replace('<!--component:footer-->', '</main>\n<!--component:footer-->', 1)
+    return h
+
 def bake_components(h, page):
     for name, body in comp.items():
         b = set_active(body, page) if name == 'navbar' else body
@@ -47,6 +62,10 @@ def bake_components(h, page):
             h = pat_marked.sub(lambda m: block, h)
         else:
             h = pat_slot.sub(lambda m: block, h)
+    h = ensure_main(h)
+    mid = re.search(r'<main[^>]*id="([^"]+)"', h)
+    if mid and mid.group(1) != 'main':
+        h = h.replace('href="#main"', f'href="#{mid.group(1)}"')
     return h
 
 # ---------- 2. rendered lists (services / projects) ----------

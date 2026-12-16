@@ -41,7 +41,7 @@
   function serviceCardHTML(service) {
     const icon = (window.ArkumIcons && window.ArkumIcons[service.icon]) || window.ArkumIcons.shield;
     return `
-      <a href="${SERVICE_URLS[service.id] || 'service-details.html?service=' + service.id}" class="card service-card" aria-label="${service.name}">
+      <a href="${SERVICE_URLS[service.id] || 'service-details.html?service=' + service.id}" class="card service-card">
         <div class="hex-icon">${icon}</div>
         <h3 class="text-h4" style="margin-bottom: 8px;">${service.name}</h3>
         <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 20px;">${service.short}</p>

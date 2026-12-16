@@ -33,7 +33,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/custom.css?v=20261216" />
+  <link rel="stylesheet" href="css/custom.css?v=20261217" />
 </head>
 <body>
 
@@ -51,12 +51,13 @@
      3. The data-page attribute matches filename without .html
      ============================================================ -->
 
-<nav class="navbar" id="navbar">
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar" id="navbar" aria-label="Main">
   <div class="navbar-inner">
 
     <!-- Logo -->
-    <a href="index.html" class="navbar-logo" aria-label="Arkum Tech home">
-      <img src="assets/images/logo-mark.png" class="logo-mark" alt="Arkum Tech" />
+    <a href="index.html" class="navbar-logo" aria-label="ARKUMTECH home">
+      <img src="assets/images/logo-mark.png" class="logo-mark" alt="Arkum Tech" width="40" height="40" decoding="async" />
       <span>ARKUM<span class="logo-accent">TECH</span></span>
     </a>
 
@@ -99,6 +100,7 @@
 
 </nav>
 <!--/component:navbar-->
+<main id="main">
 
   <!-- ========== HERO ========== -->
   <section class="hero">
@@ -299,7 +301,7 @@
 
       <!-- Services rendered from /data/services.json -->
       <div class="services-grid reveal-stagger" data-render="services" data-limit="8"><!--render:services-->
-<a href="cctv-systems.html" class="card service-card" aria-label="CCTV Systems">
+<a href="cctv-systems.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
     <circle cx="12" cy="12" r="3"></circle>
@@ -314,7 +316,7 @@
         </div>
       </a>
     
-      <a href="access-control-systems.html" class="card service-card" aria-label="Access Control Systems">
+      <a href="access-control-systems.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <rect x="3" y="11" width="18" height="11" rx="2"></rect>
     <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
@@ -330,7 +332,7 @@
         </div>
       </a>
     
-      <a href="time-attendance-systems.html" class="card service-card" aria-label="Time &amp; Attendance">
+      <a href="time-attendance-systems.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="9"></circle>
     <path d="M12 7v5l3 2"></path>
@@ -345,7 +347,7 @@
         </div>
       </a>
     
-      <a href="turnstiles-entrance-control.html" class="card service-card" aria-label="Turnstile &amp; Entrance Control">
+      <a href="turnstiles-entrance-control.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3 21V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14"></path>
     <path d="M21 21V7a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v14"></path>
@@ -362,7 +364,7 @@
         </div>
       </a>
     
-      <a href="networking-low-current.html" class="card service-card" aria-label="Networking &amp; Low Current">
+      <a href="networking-low-current.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="5" r="2"></circle>
     <circle cx="5" cy="19" r="2"></circle>
@@ -382,7 +384,7 @@
         </div>
       </a>
     
-      <a href="general-supplies.html" class="card service-card" aria-label="General Supplies">
+      <a href="general-supplies.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M21 8L12 3 3 8v8l9 5 9-5V8z"></path>
     <path d="M3 8l9 5 9-5"></path>
@@ -398,7 +400,7 @@
         </div>
       </a>
     
-      <a href="technical-consulting-installation.html" class="card service-card" aria-label="Installation &amp; Technical Consulting">
+      <a href="technical-consulting-installation.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="3"></circle>
     <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -413,7 +415,7 @@
         </div>
       </a>
     
-      <a href="software-app-development.html" class="card service-card" aria-label="Software &amp; App Development">
+      <a href="software-app-development.html" class="card service-card">
         <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></div>
         <h3 class="text-h4" style="margin-bottom: 8px;">Software &amp; App Development</h3>
         <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 20px;">Custom Windows desktop and Android / iOS applications, dashboards and integrations built around your systems and workflows.</p>
@@ -469,7 +471,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
             </div>
             <div>
-              <h4>Certified Integrators</h4>
+              <h4 aria-level="3">Certified Integrators</h4>
               <p>Manufacturer-certified engineers across surveillance, access control, and networking platforms.</p>
             </div>
           </div>
@@ -479,7 +481,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
             </div>
             <div>
-              <h4>End-to-End System Design</h4>
+              <h4 aria-level="3">End-to-End System Design</h4>
               <p>Site survey, specification, installation, commissioning, and lifecycle maintenance — single accountability.</p>
             </div>
           </div>
@@ -489,7 +491,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
             </div>
             <div>
-              <h4>Built to Scale</h4>
+              <h4 aria-level="3">Built to Scale</h4>
               <p>Architectures designed for growth — multi-site rollouts, phased deployments, and standardized platforms.</p>
             </div>
           </div>
@@ -499,7 +501,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3z"/><path d="M3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>
             </div>
             <div>
-              <h4>Responsive Support</h4>
+              <h4 aria-level="3">Responsive Support</h4>
               <p>Daily support from 9 AM to 9 PM, backed by remote monitoring and preventive maintenance.</p>
             </div>
           </div>
@@ -607,7 +609,8 @@
 <!--/component:cta-band-->
 
   <!-- ========== FOOTER ========== -->
-  <!--component:footer-->
+  </main>
+<!--component:footer-->
 <!-- ============================================================
      ARKUM TECH — FOOTER COMPONENT
      ------------------------------------------------------------
@@ -644,7 +647,7 @@
 
       <!-- Column 2: Services -->
       <div class="footer-col">
-        <h4>Services</h4>
+        <p class="fh">Services</p>
         <ul>
           <li><a href="cctv-systems.html">CCTV Systems</a></li>
           <li><a href="access-control-systems.html">Access Control</a></li>
@@ -659,7 +662,7 @@
 
       <!-- Column 3: Company -->
       <div class="footer-col">
-        <h4>Company</h4>
+        <p class="fh">Company</p>
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="services.html">All Services</a></li>
@@ -672,7 +675,7 @@
 
       <!-- Column 4: Contact -->
       <div class="footer-col">
-        <h4>Contact</h4>
+        <p class="fh">Contact</p>
         <ul>
           <li style="display:flex;align-items:flex-start;gap:8px;">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:4px;color:var(--color-electric-cyan);flex-shrink:0;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -695,7 +698,7 @@
     <div class="footer-bottom">
       <p>© <span id="footerYear">2026</span> Arkum Tech. All rights reserved.</p>
       <p class="footer-ar" dir="rtl" lang="ar" style="font-size:.8125rem;color:var(--color-slate-400)">أركوم تك — كاميرات مراقبة · تحكم في الدخول · حضور وانصراف · بوابات · شبكات وتيار خفيف — القاهرة، مصر</p>
-      <p style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--color-slate-600);letter-spacing:0.1em;">// SECURITY · INFRASTRUCTURE · INTEGRATION</p>
+      <p style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--color-slate-400);letter-spacing:0.1em;">// SECURITY · INFRASTRUCTURE · INTEGRATION</p>
     </div>
 
   </div>
@@ -703,13 +706,13 @@
 <!--/component:footer-->
 
   <!-- ========== WHATSAPP FLOAT ========== -->
-  <a href="https://wa.me/201111016335" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
+  <aside aria-label="WhatsApp"><a href="https://wa.me/201111016335" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-  </a>
+  </a></aside>
 
   <!-- Scripts -->
-  <script src="js/icons.js?v=20261216"></script>
-  <script src="js/main.js?v=20261216"></script>
-  <script src="js/data-loader.js?v=20261216"></script>
+  <script src="js/icons.js?v=20261217"></script>
+  <script src="js/main.js?v=20261217"></script>
+  <script src="js/data-loader.js?v=20261217"></script>
 </body>
 </html>
