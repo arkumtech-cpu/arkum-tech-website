@@ -3,7 +3,7 @@
 > Arkum Tech (أركوم تك) is a Cairo-based security solutions provider and system integrator. It designs, supplies, installs and supports CCTV, access control, time & attendance, turnstiles, networking and low-current systems, and also offers technical consulting, professional installation and custom desktop/mobile software development.
 
 - Address: Street 9, Mokattam, Cairo, Egypt (شارع 9، المقطم، القاهرة)
-- Telegram bot: https://t.me/ArkumTechBot_bot (contact by email or Telegram only)
+- Contact: email or the on-site chat only (no phone / WhatsApp published)
 - Email: info@arkumtech.com
 - Hours: 9:00 AM – 9:00 PM
 - Languages: Arabic, English
