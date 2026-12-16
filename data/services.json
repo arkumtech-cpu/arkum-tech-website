@@ -1,313 +1,327 @@
 {
-  "services": [
+ "services": [
+  {
+   "id": "cctv",
+   "slug": "cctv-systems",
+   "icon": "camera",
+   "name": "كاميرات المراقبة CCTV",
+   "nameEn": "CCTV Systems",
+   "tagline": "مراقبة بكاميرات IP وتحليل ذكي للفيديو",
+   "short": "كاميرات عالية الدقة وتسجيل مركزي ومشاهدة عن بُعد لكل مواقعك.",
+   "description": "نصمم ونركّب أنظمة مراقبة بكاميرات IP وتسجيل مركزي وبرامج إدارة فيديو، من موقع واحد حتى فروع متعددة، مع إمكانية المشاهدة من الموبايل والكمبيوتر.",
+   "features": [
+    "كاميرات IP بدقة تصل إلى 4K / 8MP مع رؤية ليلية وأشعة تحت الحمراء",
+    "تحليلات ذكية: كشف التسلل والتجوّل وعبور الخط والتقاط الوجوه",
+    "نظام إدارة فيديو مركزي (VMS) يدعم أكثر من موقع",
+    "تسجيل على الجهاز وعلى خادم مركزي مع نسخ احتياطي",
+    "توافق ONVIF للربط مع أنظمة وأجهزة أخرى",
+    "مشاهدة عن بُعد من الموبايل والويب بصلاحيات لكل مستخدم"
+   ],
+   "useCases": [
     {
-      "id": "cctv",
-      "name": "CCTV Systems",
-      "tagline": "IP surveillance with intelligent video analytics",
-      "short": "High-resolution monitoring, intelligent analytics, and centralized management across distributed sites.",
-      "icon": "camera",
-      "description": "Deploy enterprise-grade IP video surveillance with edge analytics, centralized VMS, and forensic-grade recording. From single-site coverage to multi-location deployments with unified command and control.",
-      "features": [
-        "4K / 8MP IP cameras with low-light and IR capability",
-        "AI-driven analytics: intrusion, loitering, line-crossing, face capture",
-        "Centralized Video Management System (VMS) with multi-site support",
-        "Edge + central recording with redundancy and failover",
-        "ONVIF-compliant integration with third-party platforms",
-        "Mobile and web-based remote viewing with role-based access"
-      ],
-      "useCases": [
-        {
-          "title": "Perimeter Surveillance",
-          "desc": "Thermal and analytic cameras securing facility boundaries with automated intrusion alerts."
-        },
-        {
-          "title": "Retail & Commercial",
-          "desc": "Loss-prevention coverage with people-counting and heat-map analytics."
-        },
-        {
-          "title": "Critical Infrastructure",
-          "desc": "Hardened cameras and encrypted streams for utilities, data centers, and industrial sites."
-        }
-      ],
-      "components": [
-        "IP Cameras",
-        "NVR / VMS",
-        "Storage Arrays",
-        "PoE Switches",
-        "Encoders",
-        "Display Walls"
-      ]
+     "title": "تأمين المحيط والأسوار",
+     "desc": "كاميرات بتحليل ذكي لتنبيهك فور رصد أي تسلل حول المنشأة."
     },
     {
-      "id": "access-control",
-      "name": "Access Control Systems",
-      "tagline": "Credential, biometric, and mobile access management",
-      "short": "Card, biometric, and mobile credentials with full audit logging and policy-based access.",
-      "icon": "lock",
-      "description": "Control who enters, when, and where — across single doors or enterprise campuses. Integrated with HR systems, visitor management, and intrusion alarms for a unified physical security posture.",
-      "features": [
-        "Card, PIN, biometric (fingerprint, face), and mobile credentials",
-        "Anti-passback, dual authentication, and time-zone restrictions",
-        "Centralized policy engine with audit trails and compliance reporting",
-        "Integration with HR, visitor management, and emergency systems",
-        "Wiegand, OSDP, and IP-based controller architectures",
-        "Lockdown protocols and emergency override workflows"
-      ],
-      "useCases": [
-        {
-          "title": "Corporate Headquarters",
-          "desc": "Multi-tier access zones with executive-floor restrictions and visitor escort enforcement."
-        },
-        {
-          "title": "Healthcare Facilities",
-          "desc": "Restricted-area control for pharmacies, server rooms, and patient records."
-        },
-        {
-          "title": "Industrial Sites",
-          "desc": "Contractor management, certification gating, and high-risk-zone authorization."
-        }
-      ],
-      "components": [
-        "IP Controllers",
-        "Card Readers",
-        "Biometric Terminals",
-        "Electric Strikes",
-        "Maglocks",
-        "Door Position Sensors"
-      ]
+     "title": "المحلات والمراكز التجارية",
+     "desc": "تغطية للحد من الفاقد مع عدّ الزوار وخرائط الازدحام."
     },
     {
-      "id": "time-attendance",
-      "name": "Time & Attendance",
-      "tagline": "Workforce time tracking with payroll integration",
-      "short": "Biometric and card-based attendance with HR system integration and reporting.",
-      "icon": "clock",
-      "description": "Accurate workforce time capture with biometric verification, shift management, and direct payroll integration. Eliminate buddy-punching, reduce administrative overhead, and produce audit-ready records.",
-      "features": [
-        "Fingerprint, face, and palm-vein verification",
-        "Shift scheduling, overtime, and leave management",
-        "Direct integration with payroll and ERP systems",
-        "Geo-fenced mobile clock-in for field workforce",
-        "Compliance reporting for labor regulations",
-        "Multi-location consolidation with centralized reporting"
-      ],
-      "useCases": [
-        {
-          "title": "Manufacturing",
-          "desc": "Shift-based tracking with line-by-line productivity and overtime control."
-        },
-        {
-          "title": "Hospitality",
-          "desc": "Multi-shift, multi-role workforce with auto-scheduled rostering."
-        },
-        {
-          "title": "Distributed Workforce",
-          "desc": "Mobile geo-fenced clock-in for sales, service, and field engineering teams."
-        }
-      ],
-      "components": [
-        "Biometric Terminals",
-        "Time Clock Devices",
-        "Mobile Apps",
-        "Reporting Software",
-        "Payroll Connectors"
-      ]
-    },
-    {
-      "id": "turnstiles",
-      "name": "Turnstile & Entrance Control",
-      "tagline": "Physical entrance control for high-throughput environments",
-      "short": "Tripod, swing, and full-height turnstiles integrated with access control and ticketing.",
-      "icon": "gate",
-      "description": "Manage pedestrian flow at high-traffic entry points without compromising security. From discrete office lobbies to high-throughput stadium gates, integrated with credential, ticket, or QR-code authentication.",
-      "features": [
-        "Tripod, swing-gate, speed-gate, and full-height options",
-        "Integrated with access control, ticketing, and visitor systems",
-        "Anti-tailgating sensors and bidirectional throughput",
-        "ADA-compliant lanes and emergency egress modes",
-        "QR, NFC, RFID, and biometric authentication",
-        "Stainless steel, glass, and architectural finishes"
-      ],
-      "useCases": [
-        {
-          "title": "Office Lobbies",
-          "desc": "Speed gates with employee credentials and visitor QR-code passes."
-        },
-        {
-          "title": "Transit & Stadiums",
-          "desc": "Full-height and tripod gates for high-volume ticketed entry."
-        },
-        {
-          "title": "Industrial Gates",
-          "desc": "Hardened turnstiles for plant entrances with PPE-compliance gating."
-        }
-      ],
-      "components": [
-        "Tripod Turnstiles",
-        "Speed Gates",
-        "Swing Gates",
-        "Full-Height Turnstiles",
-        "Reader Pedestals",
-        "Lane Controllers"
-      ]
-    },
-    {
-      "id": "networking",
-      "name": "Networking & Low Current",
-      "tagline": "Structured cabling and low-voltage infrastructure",
-      "short": "Structured cabling, fiber, switching, and low-current systems for buildings and campuses.",
-      "icon": "network",
-      "description": "The backbone every security and IT system depends on. We design, install, and certify structured cabling, fiber backbones, and active networking infrastructure for buildings, campuses, and industrial facilities.",
-      "features": [
-        "Cat6 / Cat6A / Cat7 structured cabling, certified per TIA/EIA standards",
-        "Single-mode and multi-mode fiber backbones with OTDR certification",
-        "Managed PoE+ switching, VLANs, and QoS for AV / security",
-        "Wireless coverage planning with site surveys and heat maps",
-        "Server room, MDF, and IDF design and build",
-        "Public address, intercom, and nurse-call low-current systems"
-      ],
-      "useCases": [
-        {
-          "title": "Office Build-Out",
-          "desc": "Full structured cabling, racks, switching, and Wi-Fi for new tenant fit-outs."
-        },
-        {
-          "title": "Multi-Building Campus",
-          "desc": "Fiber backbone connecting buildings with redundant ring topology."
-        },
-        {
-          "title": "Industrial Networks",
-          "desc": "Hardened, ruggedized switching for plant-floor monitoring and SCADA."
-        }
-      ],
-      "components": [
-        "Structured Cabling",
-        "Fiber Backbone",
-        "Managed Switches",
-        "Wireless APs",
-        "Server Racks",
-        "Patch Panels"
-      ]
-    },
-    {
-      "id": "supplies",
-      "name": "General Supplies",
-      "tagline": "Trusted hardware sourcing and procurement",
-      "short": "Authorized sourcing of cables, hardware, components, and consumables from leading vendors.",
-      "icon": "box",
-      "description": "Streamlined procurement of certified hardware, cables, and consumables. Authorized vendor relationships ensure authentic equipment, warranty support, and supply continuity for ongoing projects and maintenance.",
-      "features": [
-        "Authorized vendor relationships with leading manufacturers",
-        "Bulk and project-based procurement with delivery scheduling",
-        "Certified products with manufacturer warranty coverage",
-        "Cabling, connectors, racks, accessories, and consumables",
-        "Replacement parts and end-of-life equipment alternatives",
-        "Technical advisory on product selection and compatibility"
-      ],
-      "useCases": [
-        {
-          "title": "Project Procurement",
-          "desc": "Single-source supply for full security and networking deployments."
-        },
-        {
-          "title": "Maintenance Stock",
-          "desc": "Replenishment supply for facilities maintenance and IT operations."
-        },
-        {
-          "title": "Specification Advisory",
-          "desc": "Consultative product selection for engineering and design teams."
-        }
-      ],
-      "components": [
-        "Cabling",
-        "Connectors",
-        "Racks & Enclosures",
-        "Power Distribution",
-        "Tools & Accessories",
-        "Replacement Parts"
-      ]
-    },
-    {
-      "id": "consulting",
-      "name": "Installation & Technical Consulting",
-      "tagline": "Engineering oversight from first quotation to final handover",
-      "short": "Site surveys, technical review of quotations, professional installation and supervision — so every project is delivered right.",
-      "icon": "cog",
-      "description": "Having Arkum Tech involved from the first quotation to final handover protects your investment. We survey the site, review and validate technical proposals and bills of quantities, carry out or supervise the installation, and test every system before it goes live — so the work is completed correctly, to specification, and fully documented.",
-      "features": [
-        "Site survey and requirements analysis before any commitment",
-        "Independent technical review of quotations and bills of quantities (BOQ)",
-        "System design: camera coverage, door schedules, network and cabling plans",
-        "Installation by trained technicians following manufacturer and industry standards",
-        "On-site supervision and quality checks for third-party contractors",
-        "Testing, commissioning, documentation and user training at handover"
-      ],
-      "useCases": [
-        {
-          "title": "Quotation Validation",
-          "desc": "A second technical opinion on vendor offers: specifications, quantities, compatibility and hidden gaps — reviewed before you sign."
-        },
-        {
-          "title": "Corporate Fit-Outs",
-          "desc": "Technical consultation on the security and low-current scope, coordinated with MEP and civil teams from design to delivery."
-        },
-        {
-          "title": "Retrofit & Upgrade",
-          "desc": "Assessment of existing CCTV, access control and cabling, then an upgrade plan that reuses what still works."
-        }
-      ],
-      "components": [
-        "Site Survey",
-        "BOQ Review",
-        "System Design",
-        "Installation",
-        "Supervision",
-        "Commissioning",
-        "Documentation",
-        "Maintenance Plans"
-      ],
-      "outcome": "A project delivered to specification — documented, tested and handed over with the confidence that every system works as designed."
-    },
-    {
-      "id": "software",
-      "name": "Software & App Development",
-      "tagline": "Custom desktop and mobile applications for security and operations",
-      "short": "Custom Windows desktop and Android / iOS applications, dashboards and integrations built around your systems and workflows.",
-      "icon": "code",
-      "description": "Our software department builds custom applications that connect to the systems we install and to your business workflows: desktop software for control rooms and back offices, and mobile apps for staff, guards and customers — from attendance and visitor management to monitoring dashboards and ERP integrations.",
-      "features": [
-        "Windows desktop applications: control-room tools, reporting and device management",
-        "Android and iOS apps (cross-platform with Flutter) for staff, guards and customers",
-        "Integration with CCTV, access control and attendance devices through vendor SDKs and APIs",
-        "Custom dashboards, reports and real-time alerts",
-        "Attendance, payroll, HR and ERP integrations",
-        "Secure back-end APIs, role-based access and ongoing maintenance"
-      ],
-      "useCases": [
-        {
-          "title": "Attendance & HR Apps",
-          "desc": "Mobile and desktop attendance tools connected to biometric devices, with shift rules and payroll-ready reports."
-        },
-        {
-          "title": "Visitor & Guard Management",
-          "desc": "QR visitor passes, guard patrol check-ins and incident reporting from a mobile app, tied to your access control."
-        },
-        {
-          "title": "Monitoring Dashboards",
-          "desc": "Unified web and desktop dashboards combining device status, events and reports across sites."
-        }
-      ],
-      "components": [
-        "Windows Desktop Apps",
-        "Android & iOS Apps",
-        "Flutter",
-        "REST APIs",
-        "Device SDK Integration",
-        "Dashboards & Reports",
-        "Cloud / On-prem Hosting",
-        "Support & Updates"
-      ],
-      "outcome": "Software that fits how your team actually works — connected to your devices, secured by design, and maintained after launch."
+     "title": "المنشآت الحيوية",
+     "desc": "كاميرات مقاومة للظروف القاسية وبث مشفّر للمصانع ومراكز البيانات والمرافق."
     }
-  ]
+   ],
+   "components": [
+    "كاميرات IP",
+    "أجهزة تسجيل NVR",
+    "برنامج VMS",
+    "وحدات تخزين",
+    "سويتشات PoE",
+    "شاشات عرض"
+   ]
+  },
+  {
+   "id": "access-control",
+   "slug": "access-control-systems",
+   "icon": "lock",
+   "name": "أنظمة التحكم في الدخول",
+   "nameEn": "Access Control Systems",
+   "tagline": "كروت وبصمة ووجه وموبايل لإدارة الدخول",
+   "short": "كروت وبصمة ووجه مع سجل كامل بمن دخل ومتى وأين.",
+   "description": "تحكّم في من يدخل ومتى وأين، من باب واحد حتى مجمّع كامل، مع ربط بالموارد البشرية وإدارة الزوار وأنظمة الإنذار.",
+   "features": [
+    "كارت أو رمز PIN أو بصمة أو وجه أو موبايل كوسيلة دخول",
+    "منع الدخول المتكرر (Anti-passback) وتحديد أوقات الدخول لكل شخص",
+    "إدارة مركزية للصلاحيات مع سجل أحداث وتقارير",
+    "ربط مع الحضور والانصراف وإدارة الزوار والطوارئ",
+    "دعم متحكمات Wiegand وOSDP وIP",
+    "وضع الطوارئ وفتح الأبواب عند الحاجة"
+   ],
+   "useCases": [
+    {
+     "title": "المقار الإدارية",
+     "desc": "مناطق دخول متدرجة وقيود على الأدوار الإدارية ومرافقة الزوار."
+    },
+    {
+     "title": "المستشفيات والعيادات",
+     "desc": "تقييد دخول الصيدليات وغرف الخوادم وأرشيف الملفات."
+    },
+    {
+     "title": "المصانع والمواقع الصناعية",
+     "desc": "تنظيم دخول المقاولين وتحديد من يُسمح له بدخول المناطق الخطرة."
+    }
+   ],
+   "components": [
+    "متحكمات IP",
+    "قارئات الكروت",
+    "أجهزة البصمة والوجه",
+    "أقفال كهربائية",
+    "أقفال مغناطيسية",
+    "حساسات الأبواب"
+   ]
+  },
+  {
+   "id": "time-attendance",
+   "slug": "time-attendance-systems",
+   "icon": "clock",
+   "name": "أنظمة الحضور والانصراف",
+   "nameEn": "Time & Attendance",
+   "tagline": "تسجيل دوام دقيق مع ربط بالرواتب",
+   "short": "بصمة ووجه وكارت لتسجيل الحضور مع تقارير وربط بالموارد البشرية.",
+   "description": "تسجيل دقيق لدوام الموظفين بالبصمة أو الوجه أو الكارت، مع إدارة الورديات والإجازات وربط بنظام الرواتب، لتقليل العمل الإداري وتجنّب التسجيل بالنيابة.",
+   "features": [
+    "تحقق بالبصمة أو الوجه أو بصمة الكف",
+    "جدولة الورديات وحساب الإضافي وإدارة الإجازات",
+    "ربط مباشر مع أنظمة الرواتب والـ ERP",
+    "تسجيل حضور من الموبايل بالموقع الجغرافي للعاملين في الميدان",
+    "تقارير جاهزة للمراجعة والالتزام بلوائح العمل",
+    "تجميع بيانات عدة فروع في تقرير مركزي"
+   ],
+   "useCases": [
+    {
+     "title": "المصانع",
+     "desc": "متابعة الورديات والإضافي مع تقارير لكل خط إنتاج."
+    },
+    {
+     "title": "الفنادق والمطاعم",
+     "desc": "فرق متعددة الورديات والأدوار مع جدولة تلقائية."
+    },
+    {
+     "title": "فرق المبيعات والصيانة",
+     "desc": "تسجيل حضور بالموبايل ضمن نطاق جغرافي للعاملين خارج المقر."
+    }
+   ],
+   "components": [
+    "أجهزة بصمة ووجه",
+    "أجهزة تسجيل الدوام",
+    "تطبيقات موبايل",
+    "برنامج التقارير",
+    "ربط الرواتب"
+   ]
+  },
+  {
+   "id": "turnstiles",
+   "slug": "turnstiles-entrance-control",
+   "icon": "gate",
+   "name": "البوابات الدوّارة والتحكم في المداخل",
+   "nameEn": "Turnstile & Entrance Control",
+   "tagline": "تنظيم حركة الدخول والخروج",
+   "short": "بوابات دوّارة وسريعة وحواجز مرتبطة بأنظمة التحكم في الدخول.",
+   "description": "ننظم حركة المشاة عند المداخل المزدحمة دون التضحية بالأمان، من ردهات المكاتب حتى بوابات الملاعب، مع ربط بالكروت أو التذاكر أو رموز QR.",
+   "features": [
+    "بوابات ثلاثية الأذرع وبوابات سريعة وأرجوحية وأخرى بارتفاع كامل",
+    "ربط مع التحكم في الدخول والتذاكر وإدارة الزوار",
+    "حساسات لمنع التسلل خلف الشخص الآخر وحركة في الاتجاهين",
+    "ممرات مجهزة لذوي الإعاقة ووضع فتح الطوارئ",
+    "دعم QR وNFC وRFID والبصمة",
+    "تشطيبات ستانلس ستيل وزجاج بحسب ديكور المكان"
+   ],
+   "useCases": [
+    {
+     "title": "ردهات المكاتب",
+     "desc": "بوابات سريعة بكروت الموظفين ورموز QR للزوار."
+    },
+    {
+     "title": "الأندية والمنشآت العامة",
+     "desc": "بوابات بارتفاع كامل أو ثلاثية الأذرع لدخول عالي الكثافة."
+    },
+    {
+     "title": "مداخل المصانع",
+     "desc": "بوابات قوية لمداخل المنشآت الصناعية مع التحقق من الهوية."
+    }
+   ],
+   "components": [
+    "بوابات ثلاثية الأذرع",
+    "بوابات سريعة",
+    "بوابات أرجوحية",
+    "بوابات بارتفاع كامل",
+    "قارئات",
+    "متحكمات الممرات"
+   ]
+  },
+  {
+   "id": "networking",
+   "slug": "networking-low-current",
+   "icon": "network",
+   "name": "الشبكات والتيار الخفيف",
+   "nameEn": "Networking & Low Current",
+   "tagline": "كابلات مهيكلة وبنية تحتية للتيار الخفيف",
+   "short": "كابلات مهيكلة وفايبر وسويتشات وواي فاي للمباني والمجمعات.",
+   "description": "هي العمود الفقري لأنظمة الأمن وتقنية المعلومات. نصمم وننفذ ونختبر الكابلات المهيكلة وخطوط الفايبر والشبكات النشطة للمباني والمجمعات والمنشآت الصناعية.",
+   "features": [
+    "كابلات Cat6 وCat6A مهيكلة وفق معايير TIA/EIA",
+    "شبكات فايبر سنجل مود ومالتي مود مع اختبار القياس",
+    "سويتشات مُدارة بدعم PoE+ وVLAN لأنظمة الأمن والصوت والفيديو",
+    "تخطيط تغطية الواي فاي بمعاينة الموقع",
+    "تصميم وتنفيذ غرف الخوادم والـ MDF/IDF",
+    "أنظمة الصوت والإنتركوم والنداء بالتيار الخفيف"
+   ],
+   "useCases": [
+    {
+     "title": "تجهيز المكاتب",
+     "desc": "كابلات وراكات وسويتشات وواي فاي لمقر جديد."
+    },
+    {
+     "title": "المجمعات متعددة المباني",
+     "desc": "ربط المباني بالفايبر مع تصميم يتحمل الأعطال."
+    },
+    {
+     "title": "الشبكات الصناعية",
+     "desc": "سويتشات صناعية لمراقبة خطوط الإنتاج والأنظمة."
+    }
+   ],
+   "components": [
+    "كابلات مهيكلة",
+    "فايبر أوبتيك",
+    "سويتشات مُدارة",
+    "نقاط وصول واي فاي",
+    "راكات خوادم",
+    "باتش بانل"
+   ]
+  },
+  {
+   "id": "supplies",
+   "slug": "general-supplies",
+   "icon": "box",
+   "name": "التوريدات العامة",
+   "nameEn": "General Supplies",
+   "tagline": "توريد أجهزة وكابلات وملحقات للمشروعات",
+   "short": "توريد كاميرات وأقفال وكابلات وملحقات للمشروعات والصيانة.",
+   "description": "توريد منظم للأجهزة والكابلات والمستلزمات لمشروعات الأمن والتيار الخفيف، مع اختيار مناسب للمنتج وتوافقه مع باقي النظام.",
+   "features": [
+    "توريد من موردين معتمدين لأجهزة أصلية",
+    "توريد بالجملة أو لكل مشروع بجدول تسليم",
+    "منتجات بضمان المصنّع",
+    "كابلات وموصلات وراكات وملحقات ومستهلكات",
+    "قطع غيار وبدائل للأجهزة القديمة",
+    "استشارة فنية في اختيار المنتج وتوافقه"
+   ],
+   "useCases": [
+    {
+     "title": "توريد المشروعات",
+     "desc": "مصدر واحد لتوريد مشروع أمن وشبكات كامل."
+    },
+    {
+     "title": "مخزون الصيانة",
+     "desc": "تعويض النواقص لفرق الصيانة والتشغيل."
+    },
+    {
+     "title": "مراجعة المواصفات",
+     "desc": "مساعدة المهندسين والمقاولين في اختيار الأجهزة المناسبة."
+    }
+   ],
+   "components": [
+    "كابلات",
+    "موصلات",
+    "راكات وخزائن",
+    "توزيع الطاقة",
+    "أدوات وملحقات",
+    "قطع غيار"
+   ]
+  },
+  {
+   "id": "consulting",
+   "slug": "technical-consulting-installation",
+   "icon": "cog",
+   "name": "التركيب والاستشارات الفنية",
+   "nameEn": "Installation & Technical Consulting",
+   "tagline": "إشراف هندسي من أول عرض سعر حتى التسليم",
+   "short": "معاينة ومراجعة عروض الأسعار وتركيب وإشراف حتى التسليم.",
+   "description": "مشاركتنا من أول عرض سعر حتى التسليم تحمي استثمارك. نعاين الموقع، ونراجع العروض الفنية وجداول الكميات، وننفّذ التركيب أو نشرف عليه، ونختبر كل نظام قبل تشغيله ليُنجز العمل بشكل صحيح وموثّق.",
+   "features": [
+    "معاينة الموقع وتحليل المتطلبات قبل أي التزام",
+    "مراجعة فنية مستقلة لعروض الأسعار وجداول الكميات (BOQ)",
+    "تصميم النظام: تغطية الكاميرات وجداول الأبواب وخطط الشبكة والكابلات",
+    "تركيب بواسطة فنيين مدرّبين وفق معايير المصنّع والصناعة",
+    "إشراف ومتابعة جودة على أعمال المقاولين الآخرين",
+    "اختبار وتشغيل وتوثيق وتدريب المستخدمين عند التسليم"
+   ],
+   "useCases": [
+    {
+     "title": "مراجعة عروض الأسعار",
+     "desc": "رأي فني ثانٍ في عروض الموردين: المواصفات والكميات والتوافق والنواقص، قبل التوقيع."
+    },
+    {
+     "title": "تجهيز المقار",
+     "desc": "استشارة في نطاق الأمن والتيار الخفيف بالتنسيق مع الفرق المدنية والكهروميكانيكية."
+    },
+    {
+     "title": "التطوير والتحديث",
+     "desc": "تقييم أنظمة الكاميرات والتحكم والكابلات الحالية وخطة تحديث تستفيد مما يصلح."
+    }
+   ],
+   "components": [
+    "معاينة الموقع",
+    "مراجعة BOQ",
+    "تصميم النظام",
+    "التركيب",
+    "الإشراف",
+    "التشغيل",
+    "التوثيق",
+    "خطط الصيانة"
+   ]
+  },
+  {
+   "id": "software",
+   "slug": "software-app-development",
+   "icon": "code",
+   "name": "تطوير التطبيقات والبرمجيات",
+   "nameEn": "Software & App Development",
+   "tagline": "تطبيقات موبايل وبرامج كمبيوتر مخصصة",
+   "short": "تطبيقات أندرويد وiOS وبرامج ويندوز ولوحات متابعة وتكاملات مخصصة.",
+   "description": "يبني قسم البرمجيات لدينا تطبيقات مخصصة تتصل بالأنظمة التي نركّبها وبسير عمل شركتك: برامج كمبيوتر لغرف التحكم والمكاتب، وتطبيقات موبايل للموظفين والحراس والعملاء.",
+   "features": [
+    "برامج ويندوز لغرف التحكم والتقارير وإدارة الأجهزة",
+    "تطبيقات أندرويد وiOS (متعددة المنصات بـ Flutter) للموظفين والحراس والعملاء",
+    "ربط مع الكاميرات والتحكم في الدخول وأجهزة الحضور عبر SDK وAPI",
+    "لوحات متابعة وتقارير وتنبيهات لحظية",
+    "ربط مع الحضور والرواتب والموارد البشرية والـ ERP",
+    "واجهات API آمنة وصلاحيات مستخدمين وصيانة مستمرة"
+   ],
+   "useCases": [
+    {
+     "title": "تطبيقات الحضور والموارد البشرية",
+     "desc": "أدوات حضور للموبايل والكمبيوتر متصلة بأجهزة البصمة، بقواعد ورديات وتقارير للرواتب."
+    },
+    {
+     "title": "إدارة الزوار والحراس",
+     "desc": "تصاريح زوار بـ QR ومتابعة جولات الحراس وتسجيل الحوادث من تطبيق موبايل مرتبط بالتحكم في الدخول."
+    },
+    {
+     "title": "لوحات المتابعة",
+     "desc": "لوحات ويب وكمبيوتر موحدة لحالة الأجهزة والأحداث والتقارير عبر المواقع."
+    }
+   ],
+   "components": [
+    "برامج ويندوز",
+    "تطبيقات أندرويد وiOS",
+    "Flutter",
+    "REST APIs",
+    "ربط SDK الأجهزة",
+    "لوحات وتقارير",
+    "استضافة سحابية أو محلية",
+    "دعم وتحديثات"
+   ]
+  }
+ ]
 }

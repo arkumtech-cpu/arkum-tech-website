@@ -41,23 +41,23 @@
     const rules = {
       name: {
         validate: v => v.trim().length >= 2,
-        error: 'Please enter your full name.'
+        error: 'من فضلك اكتب اسمك بالكامل.'
       },
       email: {
         validate: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
-        error: 'Please enter a valid email address.'
+        error: 'من فضلك اكتب بريداً إلكترونياً صحيحاً.'
       },
       phone: {
         validate: v => v.trim() === '' || /^[\d\s\-+()]{7,}$/.test(v.trim()),
-        error: 'Please enter a valid phone number.'
+        error: 'من فضلك اكتب رقم هاتف صحيحاً.'
       },
       service: {
         validate: v => v.trim() !== '',
-        error: 'Please select a service of interest.'
+        error: 'من فضلك اختر الخدمة المطلوبة.'
       },
       message: {
         validate: v => v.trim().length >= 10,
-        error: 'Please share at least a brief description (10+ characters).'
+        error: 'من فضلك اكتب وصفاً مختصراً للمشروع (10 أحرف على الأقل).'
       }
     };
 
@@ -105,7 +105,7 @@
         .every(Boolean);
 
       if (!allValid) {
-        showStatus('error', 'Please fix the errors above before sending.');
+        showStatus('error', 'من فضلك صحّح الأخطاء أعلاه قبل الإرسال.');
         return;
       }
 
@@ -114,7 +114,7 @@
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="animation: spin 1s linear infinite;">
           <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
         </svg>
-        Sending...
+        جاري الإرسال...
       `;
 
       const payload = {
@@ -135,7 +135,7 @@
             body: JSON.stringify(payload)
           });
           if (!res.ok) throw new Error('Submission failed (' + res.status + ')');
-          showStatus('success', 'Thank you. We\'ve received your message and will respond within one business day.');
+          showStatus('success', 'شكراً لك. وصلتنا رسالتك وسنرد عليك في أقرب وقت.');
           form.reset();
         } else {
           // Mailto fallback — opens user's mail client with prefilled message
@@ -148,7 +148,7 @@
             `Message:\n${payload.message}\n`
           );
           window.location.href = `mailto:${CONFIG.RECIPIENT_EMAIL}?subject=${subject}&body=${body}`;
-          showStatus('success', 'Your email client should open with the message ready. If it doesn\'t, please email us at ' + CONFIG.RECIPIENT_EMAIL);
+          showStatus('success', 'سيفتح تطبيق البريد برسالة جاهزة. إن لم يفتح، راسلنا على ' + CONFIG.RECIPIENT_EMAIL);
           setTimeout(() => form.reset(), 1500);
         }
       } catch (err) {
@@ -156,10 +156,10 @@
         // Backup path: open the visitor's mail app with the message prefilled
         const subj = encodeURIComponent('[Quote Request] ' + payload.service + ' — ' + payload.name);
         const bod  = encodeURIComponent('Name: ' + payload.name + '\nEmail: ' + payload.email + '\nPhone: ' + (payload.phone || 'Not provided') + '\nService: ' + payload.service + '\n\nMessage:\n' + payload.message + '\n');
-        showStatus('error', 'We could not send automatically. Please email us at ' + CONFIG.RECIPIENT_EMAIL + ' or WhatsApp +20 111 101 6335. <a href="mailto:' + CONFIG.RECIPIENT_EMAIL + '?subject=' + subj + '&body=' + bod + '" style="text-decoration:underline">Click here to send by email</a>.');
+        showStatus('error', 'تعذّر الإرسال تلقائياً. من فضلك راسلنا على ' + CONFIG.RECIPIENT_EMAIL + ' أو تواصل عبر واتساب +20 111 101 6335. <a href="mailto:' + CONFIG.RECIPIENT_EMAIL + '?subject=' + subj + '&body=' + bod + '" style="text-decoration:underline">اضغط هنا للإرسال عبر البريد</a>.');
       } finally {
         submitBtn.disabled = false;
-        submitBtn.innerHTML = `Send Message
+        submitBtn.innerHTML = `إرسال الرسالة
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>`;
       }
     });

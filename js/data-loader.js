@@ -46,7 +46,7 @@
         <h3 class="text-h4" style="margin-bottom: 8px;">${service.name}</h3>
         <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 20px;">${service.short}</p>
         <div class="card-arrow">
-          <span style="font-family:'Space Grotesk',sans-serif;font-size:0.875rem;font-weight:500;color:var(--color-electric-cyan);">Learn more</span>
+          <span style="font-family:'Space Grotesk',sans-serif;font-size:0.875rem;font-weight:500;color:var(--color-electric-cyan);">اعرف المزيد</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--color-electric-cyan);transition:transform 200ms;">
             <path d="M5 12h14M13 5l7 7-7 7"/>
           </svg>
@@ -117,12 +117,12 @@
   function projectCardHTML(project) {
     const tags = (project.tags || []).map(t => `<span class="tag tag-dot">${t}</span>`).join('');
     return `
-      <article class="card project-card" data-project-id="${project.id}">
+      <article class="card project-card" data-project-id="${project.id}" data-sector="${project.sector}">
         <div class="project-image" style="background: linear-gradient(135deg, ${project.gradient || '#1B3A6B, #0F1E36'}); aspect-ratio: 16/9; border-radius: 8px; margin-bottom: 20px; position: relative; overflow: hidden;">
           <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(45,212,240,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(45,212,240,0.08) 1px, transparent 1px);background-size:24px 24px;"></div>
           <div class="project-art">${PROJECT_ART[project.id] || PROJECT_ART[PA_FALLBACK]}</div>
-          <div style="position:absolute;top:16px;left:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">${project.sector}</div>
-          <div style="position:absolute;bottom:16px;right:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
+          <div style="position:absolute;top:16px;right:16px;font-family:'JetBrains Mono',monospace;font-size:0.6875rem;font-weight:500;letter-spacing:0.1em;color:var(--color-electric-cyan);background:rgba(10,22,40,0.7);padding:4px 10px;border-radius:4px;border:1px solid var(--border-default);">${project.sectorLabel || project.sector}</div>
+          <div style="position:absolute;bottom:16px;left:16px;width:48px;height:48px;background:rgba(10,22,40,0.6);border:1px solid var(--border-default);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--color-electric-cyan);">
             ${(window.ArkumIcons && window.ArkumIcons[project.icon]) || window.ArkumIcons.shield}
           </div>
         </div>
@@ -131,11 +131,11 @@
         <p class="text-body" style="font-size: 0.9375rem; margin-bottom: 16px;">${project.summary}</p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid var(--border-subtle);">
           <div>
-            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Scale</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);letter-spacing:0;margin-bottom:4px;">النطاق</div>
             <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">${project.scale}</div>
           </div>
           <div>
-            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px;">Location</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:0.6875rem;color:var(--color-slate-400);letter-spacing:0;margin-bottom:4px;">الموقع</div>
             <div style="font-size:0.875rem;color:var(--color-white);font-weight:500;">${project.location}</div>
           </div>
         </div>
