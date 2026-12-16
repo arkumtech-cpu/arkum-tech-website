@@ -7,7 +7,7 @@
    ============================================================ */
 (function () {
   'use strict';
-  var ENDPOINT = 'chat-handler.php';
+  var ENDPOINT = 'chat-handler.php', POLL = 'chat-poll.php';
   var T = {
     title: 'تحدث مع أركوم تك',
     sub: 'اكتب طلبك وسنتواصل معك',
@@ -16,6 +16,7 @@
     send: 'إرسال', sending: 'جاري الإرسال…',
     needName: 'اكتب اسمك من فضلك.', needPhone: 'اكتب رقم هاتف صحيح للتواصل معك.', needMsg: 'اكتب طلبك أو استفسارك.',
     ok: 'وصلتنا رسالتك ✅ سيتواصل معك فريقنا على الرقم: ',
+    team: 'فريق أركوم: ',
     fail: 'تعذّر الإرسال الآن. راسلنا على info@arkumtech.com', close: 'إغلاق الشات'
   };
   var btn = document.getElementById('chatOpen');
@@ -48,7 +49,28 @@
   bubble(T.hello, 'bot');
   try { fName.value = sessionStorage.getItem('ak_n') || ''; fPhone.value = sessionStorage.getItem('ak_p') || ''; } catch (e) {}
 
-  function open() { panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); (fName.value ? fMsg : fName).focus(); }
+  /* ---- two-way: owner replies (sent from Telegram) appear here ---- */
+  var sid = '', lastId = 0, timer = null, activeUntil = 0, unread = 0;
+  function st(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
+  sid = st('ak_sid') || '';
+  if (!/^[a-f0-9]{24}$/.test(sid)) {
+    var a = new Uint8Array(12); (window.crypto || window.msCrypto).getRandomValues(a);
+    sid = Array.prototype.map.call(a, function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); st('ak_sid', sid);
+  }
+  lastId = parseInt(st('ak_last') || '0', 10) || 0;
+  var dot = document.createElement('span'); dot.className = 'chat-dot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); btn.appendChild(dot);
+  function poll() {
+    fetch(POLL + '?sid=' + sid + '&after=' + lastId, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j || !j.msgs) return;
+      j.msgs.forEach(function (m) { bubble(T.team + m.text, 'bot'); lastId = Math.max(lastId, m.id); unread++; });
+      if (j.msgs.length) { st('ak_last', String(lastId)); activeUntil = Date.now() + 30 * 60 * 1000; if (panel.hidden) dot.hidden = false; }
+    }).catch(function () {});
+  }
+  function tick() { if (Date.now() < activeUntil) { poll(); timer = setTimeout(tick, panel.hidden ? 15000 : 5000); } else timer = null; }
+  function startPolling() { activeUntil = Date.now() + 30 * 60 * 1000; if (!timer) tick(); }
+  if (st('ak_sent')) poll();   // returning visitor: show any reply that arrived while away
+
+  function open() { dot.hidden = true; unread = 0; panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); (fName.value ? fMsg : fName).focus(); }
   function close() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
   btn.setAttribute('aria-controls', 'chatPanel'); btn.setAttribute('aria-expanded', 'false');
   btn.addEventListener('click', function () { panel.hidden ? open() : close(); });
@@ -68,11 +90,11 @@
     if (msg.length < 3) { err.textContent = T.needMsg; fMsg.focus(); return; }
     sendBtn.disabled = true; sendBtn.textContent = T.sending;
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: name, phone: phone, message: msg, page: location.pathname, company_website: form.elements.company_website.value }) })
+      body: JSON.stringify({ sid: sid, name: name, phone: phone, message: msg, page: location.pathname, company_website: form.elements.company_website.value }) })
       .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (j) {
         if (j && j.ok) {
-          bubble(msg, 'me'); bubble(T.ok + phone, 'bot'); fMsg.value = '';
+          bubble(msg, 'me'); bubble(T.ok + phone + '\nإذا رددنا الآن سيظهر ردنا هنا.', 'bot'); fMsg.value = ''; st('ak_sent', '1'); startPolling();
           try { sessionStorage.setItem('ak_n', name); sessionStorage.setItem('ak_p', phone); } catch (e) {}
         } else { err.textContent = (j && j.message) || T.fail; }
       })

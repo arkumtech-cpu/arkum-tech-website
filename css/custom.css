@@ -1942,3 +1942,6 @@ html[dir="rtl"] .chat-b.bot { align-self: flex-start; }
 .chat-send { background: linear-gradient(135deg,#2DD4F0,#1E9BD8); color: #06101f; border: 0; border-radius: 10px; padding: 12px; font-weight: 700; font-size: .9375rem; cursor: pointer; min-height: 44px; }
 .chat-send:disabled { opacity: .6; cursor: wait; }
 @media (max-width: 480px) { .chat-panel, html[dir="rtl"] .chat-panel { left: 12px; right: 12px; width: auto; bottom: 88px; } .chat-row { grid-template-columns: 1fr; } }
+
+.chat-dot { position: absolute; top: 4px; inset-inline-end: 4px; width: 14px; height: 14px; border-radius: 50%; background: #ff4d5e; border: 2px solid #0B1628; }
+button.tg-float { position: fixed; }
