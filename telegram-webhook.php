@@ -1,6 +1,6 @@
 <?php
 /* ============================================================
-   ARKUM TECH — TELEGRAM BOT WEBHOOK  (@ArkumTechBot)
+   ARKUM TECH — TELEGRAM BOT WEBHOOK  (@ArkumTechBot_bot)
    ------------------------------------------------------------
    Visitors message the bot -> forwarded to the owner's Telegram.
    Owner replies (Telegram "Reply" on the forwarded message) -> sent back to the visitor.

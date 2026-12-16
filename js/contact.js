@@ -156,7 +156,7 @@
         // Backup path: open the visitor's mail app with the message prefilled
         const subj = encodeURIComponent('[Quote Request] ' + payload.service + ' — ' + payload.name);
         const bod  = encodeURIComponent('Name: ' + payload.name + '\nEmail: ' + payload.email + '\nPhone: ' + (payload.phone || 'Not provided') + '\nService: ' + payload.service + '\n\nMessage:\n' + payload.message + '\n');
-        showStatus('error', 'تعذّر الإرسال تلقائياً. من فضلك راسلنا على ' + CONFIG.RECIPIENT_EMAIL + ' أو تواصل عبر بوت تليجرام @ArkumTechBot. <a href="mailto:' + CONFIG.RECIPIENT_EMAIL + '?subject=' + subj + '&body=' + bod + '" style="text-decoration:underline">اضغط هنا للإرسال عبر البريد</a>.');
+        showStatus('error', 'تعذّر الإرسال تلقائياً. من فضلك راسلنا على ' + CONFIG.RECIPIENT_EMAIL + ' أو تواصل عبر بوت تليجرام @ArkumTechBot_bot. <a href="mailto:' + CONFIG.RECIPIENT_EMAIL + '?subject=' + subj + '&body=' + bod + '" style="text-decoration:underline">اضغط هنا للإرسال عبر البريد</a>.');
       } finally {
         submitBtn.disabled = false;
         submitBtn.innerHTML = `إرسال الرسالة

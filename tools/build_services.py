@@ -124,7 +124,7 @@ def build(i, s):
         <p class="text-lead" style="max-width:560px;margin:0 auto 32px;">حدّثنا عن موقعك ونطاق العمل والمدة المطلوبة، ونتولى كل شيء من المعاينة حتى التشغيل.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
           <a href="contact.html" class="btn btn-primary btn-lg">اطلب عرض سعر {ARROW}</a>
-          <a href="https://t.me/ArkumTechBot" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">تواصل عبر تليجرام</a>
+          <a href="https://t.me/ArkumTechBot_bot" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">تواصل عبر تليجرام</a>
         </div>
       </div>
     </div>

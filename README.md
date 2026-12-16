@@ -124,7 +124,7 @@ The new service will appear automatically on:
 
 ### How to update contact info
 
-- **Contact** — email `info@arkumtech.com` and Telegram bot `@ArkumTechBot` (no phone/WhatsApp by design); search-replace across all `.html` files
+- **Contact** — email `info@arkumtech.com` and Telegram bot `@ArkumTechBot_bot` (no phone/WhatsApp by design); search-replace across all `.html` files
 - **Social links** — `components/footer.html`
 - **Business hours** — `contact.html` (look for `.hours-card`)
 - **Office address** — `components/footer.html` and `contact.html`
