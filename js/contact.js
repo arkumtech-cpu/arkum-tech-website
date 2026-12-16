@@ -44,11 +44,11 @@
         error: 'من فضلك اكتب اسمك بالكامل.'
       },
       email: {
-        validate: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
+        validate: v => v.trim() === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
         error: 'من فضلك اكتب بريداً إلكترونياً صحيحاً.'
       },
       phone: {
-        validate: v => v.trim() === '' || /^[\d\s\-+()]{7,}$/.test(v.trim()),
+        validate: v => /^[\d\s\-+()]+$/.test(v.trim()) && v.replace(/\D/g, '').length >= 8 && v.replace(/\D/g, '').length <= 15,
         error: 'من فضلك اكتب رقم هاتف صحيحاً.'
       },
       service: {
@@ -96,6 +96,33 @@
     /* ----------------------------------------------------------
        Submit handler
        ---------------------------------------------------------- */
+    /* ---- attachments: click/drag-drop/paste (Ctrl+V), needs js/attachments.js ---- */
+    const A = window.AkAttach, files = [];
+    const zone = form.querySelector('#attachZone'), pick = form.querySelector('#attachInput'), list = form.querySelector('#attachList'), aErr = form.querySelector('#attach-error');
+    function renderFiles() {
+      list.innerHTML = '';
+      files.forEach((f, i) => {
+        const it = document.createElement('div'); it.className = 'chat-ti';
+        const v = document.createElement('span'); v.className = 'chat-ti-v';
+        if (A.isImg(f)) { const im = document.createElement('img'); im.src = URL.createObjectURL(f); im.alt = ''; v.appendChild(im); } else v.innerHTML = A.svg.file;
+        const n = document.createElement('span'); n.className = 'chat-ti-n'; n.textContent = f.name; const sz = document.createElement('small'); sz.textContent = A.fmt(f.size); n.appendChild(sz);
+        const x = document.createElement('button'); x.type = 'button'; x.className = 'chat-ti-x'; x.setAttribute('aria-label', 'حذف ' + f.name); x.innerHTML = A.svg.x;
+        x.addEventListener('click', () => { files.splice(i, 1); renderFiles(); });
+        it.append(v, n, x); list.appendChild(it);
+      });
+    }
+    function addFiles(inc) { aErr.textContent = A.add(files, inc).join(' '); renderFiles(); }
+    if (A && zone) {
+      A.loadLimits(CONFIG.FORM_ENDPOINT); pick.accept = A.accept();
+      zone.addEventListener('click', () => pick.click());
+      zone.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick.click(); } });
+      pick.addEventListener('change', () => { addFiles(pick.files); pick.value = ''; });
+      ['dragenter', 'dragover'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.add('over'); }));
+      ['dragleave', 'drop'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.remove('over'); }));
+      zone.addEventListener('drop', e => { if (e.dataTransfer && e.dataTransfer.files.length) addFiles(e.dataTransfer.files); });
+      form.addEventListener('paste', e => { const f = A.fromPaste(e); if (f.length) { e.preventDefault(); addFiles(f); } });
+    }
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
@@ -129,12 +156,13 @@
       try {
         if (CONFIG.FORM_ENDPOINT && !CONFIG.USE_MAILTO_FALLBACK) {
           // Real backend
-          const res = await fetch(CONFIG.FORM_ENDPOINT, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-          if (!res.ok) throw new Error('Submission failed (' + res.status + ')');
+          const fd = new FormData();
+          Object.keys(payload).forEach(k => fd.append(k, payload[k]));
+          files.forEach(f => fd.append('files[]', f, f.name));
+          const res = await fetch(CONFIG.FORM_ENDPOINT, { method: 'POST', body: fd });
+          const out = await res.json().catch(() => ({}));
+          if (!res.ok || !out.ok) { showStatus('error', out.message || 'تعذّر الإرسال. راسلنا على ' + CONFIG.RECIPIENT_EMAIL); return; }
+          files.length = 0; renderFiles();
           showStatus('success', 'شكراً لك. وصلتنا رسالتك وسنرد عليك في أقرب وقت.');
           form.reset();
         } else {
