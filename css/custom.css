@@ -853,38 +853,38 @@ h1, h2, h3, h4, h5, h6, .display {
 /* ============================================================
    11. WHATSAPP FLOAT
    ============================================================ */
-.whatsapp-float {
+.tg-float {
   position: fixed;
   bottom: 24px;
   right: 24px;
   width: 56px;
   height: 56px;
-  background: #25D366;
+  background: #229ED9;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+  box-shadow: 0 8px 24px rgba(34, 158, 217, 0.4);
   z-index: 90;
   transition: all var(--transition-base);
 }
 
-.whatsapp-float:hover {
+.tg-float:hover {
   transform: translateY(-4px) scale(1.05);
-  box-shadow: 0 12px 32px rgba(37, 211, 102, 0.5);
+  box-shadow: 0 12px 32px rgba(34, 158, 217, 0.5);
 }
 
-.whatsapp-float svg {
+.tg-float svg {
   width: 28px;
   height: 28px;
   color: white;
 }
 
-.whatsapp-float::before {
+.tg-float::before {
   content: '';
   position: absolute;
   inset: -4px;
-  border: 2px solid #25D366;
+  border: 2px solid #229ED9;
   border-radius: 50%;
   opacity: 0.4;
   animation: pulse-ring 2s ease-out infinite;
@@ -1908,7 +1908,7 @@ a[href^="tel"], a[href^="mailto"], .ltr { direction: ltr; unicode-bidi: embed; d
 .contact-info-card .value { unicode-bidi: plaintext; }
 
 /* RTL fixes: floating button, mono labels (no Arabic glyphs), svg labels, mobile form padding */
-html[dir="rtl"] .whatsapp-float { right: auto; left: 24px; }
+html[dir="rtl"] .tg-float { right: auto; left: 24px; }
 html[dir="rtl"] .text-label, html[dir="rtl"] .tag, html[dir="rtl"] .stat-label,
 html[dir="rtl"] .contact-info-card .label, html[dir="rtl"] .footer-tagline-mono,
 html[dir="rtl"] .hero-badge, html[dir="rtl"] [class*="mono"] { font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif; }

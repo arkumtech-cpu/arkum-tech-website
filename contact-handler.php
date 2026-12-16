@@ -67,8 +67,20 @@ $headers .= "Reply-To: $name <$email>\r\n";
 $headers .= "MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\n";
 $encSubject = '=?UTF-8?B?' . base64_encode($subject) . '?=';
 
+// Telegram notification to the owner (optional: only if ../arkum_config.php exists)
+$cfgFile = dirname(__DIR__) . '/arkum_config.php';
+$cfg = is_file($cfgFile) ? include $cfgFile : null;
+$tgSent = false;
+if (is_array($cfg) && !empty($cfg['token']) && !empty($cfg['owner_chat_id'])) {
+  $ch = curl_init('https://api.telegram.org/bot' . $cfg['token'] . '/sendMessage');
+  curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 8,
+    CURLOPT_POSTFIELDS => ['chat_id' => $cfg['owner_chat_id'], 'text' => "📨 طلب جديد من الموقع\n\n" . mb_substr($body, 0, 3500)]]);
+  $tgRes = json_decode((string)curl_exec($ch), true); curl_close($ch);
+  $tgSent = !empty($tgRes['ok']);
+}
+
 $sent = @mail($RECIPIENT, $encSubject, $body, $headers, '-f' . $FROM);
-if (!$sent) {
+if (!$sent && !$tgSent) {
   // Logged already; tell the browser so it can fall back to mailto
   out(false, 'Mail server did not accept the message.', 500);
 }

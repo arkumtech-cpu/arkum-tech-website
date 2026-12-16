@@ -124,7 +124,7 @@ The new service will appear automatically on:
 
 ### How to update contact info
 
-- **Phone, email, WhatsApp** — search-replace `+201111016335` and `info@arkumtech.com` across all `.html` files
+- **Contact** — email `info@arkumtech.com` and Telegram bot `@ArkumTechBot` (no phone/WhatsApp by design); search-replace across all `.html` files
 - **Social links** — `components/footer.html`
 - **Business hours** — `contact.html` (look for `.hours-card`)
 - **Office address** — `components/footer.html` and `contact.html`
@@ -184,7 +184,6 @@ All colors are CSS custom properties at the top of `css/custom.css`. Edit once, 
 ### Recommended additions for production:
 - Add `sitemap.xml` (you can generate from `index.html`, `about.html`, etc.)
 - Add `robots.txt`
-- Replace placeholder phone `+201111016335` with real number
 - Add Google Analytics / Plausible script tag in each `<head>` if desired
 - Compress `logo.jpg` further if loading time matters (current: 68KB)
 
@@ -193,7 +192,7 @@ All colors are CSS custom properties at the top of `css/custom.css`. Edit once, 
 ## ♿ Accessibility
 
 - Focus rings on all interactive elements (`:focus-visible`)
-- ARIA labels on icon-only buttons (WhatsApp, mobile menu)
+- ARIA labels on icon-only buttons (Telegram, mobile menu)
 - Sufficient color contrast (WCAG AA)
 - Keyboard-navigable forms with visible labels
 - Reduced motion respected (`prefers-reduced-motion`)

@@ -124,7 +124,7 @@ def build(i, s):
         <p class="text-lead" style="max-width:560px;margin:0 auto 32px;">حدّثنا عن موقعك ونطاق العمل والمدة المطلوبة، ونتولى كل شيء من المعاينة حتى التشغيل.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
           <a href="contact.html" class="btn btn-primary btn-lg">اطلب عرض سعر {ARROW}</a>
-          <a href="https://wa.me/201111016335" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">تواصل عبر واتساب</a>
+          <a href="https://t.me/ArkumTechBot" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">تواصل عبر تليجرام</a>
         </div>
       </div>
     </div>
@@ -133,9 +133,9 @@ def build(i, s):
 
 <!--component:footer--><!--/component:footer-->
 '''
-    # tail: whatsapp aside + scripts (kept from the current page)
-    wa = re.search(r'<aside aria-label="WhatsApp">.*?</aside>', cur, re.S).group(0)
-    wa = re.sub(r'aria-label="Contact via WhatsApp"', 'aria-label="تواصل عبر واتساب"', wa)
+    # tail: floating contact aside + scripts (kept from the current page)
+    wa = re.search(r'<aside aria-label="[^"]*">.*?</aside>', cur, re.S).group(0)
+    
     tail = f'\n{wa}\n\n<script src="js/icons.js?v=20261217"></script>\n<script src="js/main.js?v=20261217"></script>\n</body>\n</html>\n'
     wr(f, head + '\n' + body + tail)
 
